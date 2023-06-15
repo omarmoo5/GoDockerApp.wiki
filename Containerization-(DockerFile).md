@@ -1,11 +1,15 @@
-# Containerization (DockerFile)
-Using the `Dockerfile`, it creates an image of the Go application in 2 stages.
+## The Image Creation Process
+Using the `Dockerfile`, It creates an image of the Go application in 2 stages.
 
-### Stage 1: Build the Go application
-At this stage, I used the `golang-alpine` image to build the source code.
+### Stage 1: Building the Go application
+At this stage, I used the `golang-alpine` as a base image to build the source code.
 
 ### Stage 2: Creating the Running Image
-To reduce the image size, I copied the binary to a light container (alpine) and then created the final image which will be uploaded to the docker hub.
+* To reduce the image size, I copied the binary to a lightweight base image (`alpine`).
+
+* Selected the binary as the entry point of the container at the runtime. 
+
+Then created the final image which will could be uploaded to the docker hub.
 
 ## How to build and run ?
 The following command builds the image
