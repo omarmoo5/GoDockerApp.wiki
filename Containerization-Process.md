@@ -24,3 +24,14 @@ Now you can run a container instance using this command
 $ docker run -d -p <host_port>:9090 -e MYSQL_HOST=<Host> -e MYSQL_USER=<USER> -e MYSQL_PASS=<PASS> -e MYSQL_PORT=<PORT> <app-image-name>
 ```
 Now you have the container of the server running and you can access it through the `localhost:<host_port>`
+
+## Docker Compose
+
+With the help of the `docker-compose` you can run the whole application and the MySQL database using one command only.
+
+```bash
+$ docker-compose up
+```
+by running this command, MySQL and the server containers will be created sharing the same network.
+
+![compose](https://github.com/omarmoo5/GoDockerApp/blob/doc/doc/docker-compose.png)
